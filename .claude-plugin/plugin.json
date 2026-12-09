@@ -1,0 +1,20 @@
+{
+  "name": "cloudaeye",
+  "displayName": "CloudAEye",
+  "version": "0.38.1",
+  "description": "Bug and OWASP security review of your code changes in Claude Code, before you commit or on an open pull request.",
+  "author": {
+    "name": "CloudAEye",
+    "email": "support@cloudaeye.com",
+    "url": "https://cloudaeye.com"
+  },
+  "homepage": "https://docs.cloudaeye.com/user-guide/mcp/setup-claude-code.html",
+  "repository": "https://github.com/CloudAEye/cloudaeye-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "security",
+    "pre-commit",
+    "ai"
+  ]
+}

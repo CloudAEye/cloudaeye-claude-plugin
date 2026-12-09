@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cloudaeye": {
+      "type": "http",
+      "url": "https://api.cloudaeye.com/mcp"
+    }
+  }
+}
