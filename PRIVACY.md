@@ -1,6 +1,6 @@
 # CloudAEye plugin: privacy policy
 
-Last updated: 4 December 2026
+Last updated: 18 December 2026
 
 This policy covers the CloudAEye plugin for Claude Code and the CloudAEye service it connects to
 (`https://api.cloudaeye.com/mcp`), run by CloudAEye. It describes what the plugin sends, what the
@@ -38,6 +38,12 @@ billing. CloudAEye does not sell personal information.
 To review code, the service sends the relevant code and context to the AI model provider configured
 for your organisation in the CloudAEye console: CloudAEye's default provider, or a provider and key
 your organisation supplies. That provider's handling of the data is governed by its own terms.
+
+## Vulnerability lookups
+
+When a security or full review covers a change that moves a dependency to another version, the service looks
+up that package's name and version in [OSV.dev](https://osv.dev), a public vulnerability database run by
+Google, and may read the published fix on GitHub. It sends no code and nothing about you or your organisation.
 
 ## Where results go
 
