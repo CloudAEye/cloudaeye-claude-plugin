@@ -10,6 +10,10 @@
   },
   "homepage": "https://github.com/CloudAEye/cloudaeye-claude-plugin#readme",
   "repository": "https://github.com/CloudAEye/cloudaeye-claude-plugin",
+  "documentationUrl": "https://docs.cloudaeye.com/user-guide/mcp/usage-guide.html",
+  "supportUrl": "https://docs.cloudaeye.com/other/support.html",
+  "privacyPolicyUrl": "https://github.com/CloudAEye/cloudaeye-claude-plugin/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://www.cloudaeye.com/terms.html",
   "license": "MIT",
   "keywords": [
     "code-review",
