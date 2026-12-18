@@ -8,7 +8,7 @@
     "email": "support@cloudaeye.com",
     "url": "https://cloudaeye.com"
   },
-  "homepage": "https://docs.cloudaeye.com/user-guide/mcp/setup-claude-code.html",
+  "homepage": "https://github.com/CloudAEye/cloudaeye-claude-plugin#readme",
   "repository": "https://github.com/CloudAEye/cloudaeye-claude-plugin",
   "license": "MIT",
   "keywords": [
